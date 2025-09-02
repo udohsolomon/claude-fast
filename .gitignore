@@ -4,6 +4,10 @@
 .env.production
 .env.staging
 
+# Claude Code Settings
+# .claude/settings.local.json
+# settings.local.json
+
 # API Keys and Secrets
 **/secrets/
 **/*key*

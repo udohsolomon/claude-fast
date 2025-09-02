@@ -312,18 +312,6 @@ npm run benchmark
 
 Our Claude Fast Framework isn't just another AI tool - it's your competitive advantage. While your competitors struggle with basic automation, you'll have an intelligent AI workforce optimizing every aspect of your operations.
 
-### **Next Steps:**
-1. **[Schedule Demo](mailto:contact@example.com)** - See the complete framework in action
-2. **[Custom Assessment](mailto:assessment@example.com)** - Get your workflow optimization potential analysis
-3. **[ROI Calculator](./calculator.html)** - Calculate your specific business value
-4. **[Implementation Plan](mailto:implementation@example.com)** - Get your tailored deployment timeline
-
-### **Contact Information:**
-- **Email**: [team@claude-fast.ai](mailto:team@claude-fast.ai)
-- **Demo Booking**: [calendly.com/claude-fast-demo](https://calendly.com/claude-fast-demo)
-- **Documentation**: [docs.claude-fast.ai](https://docs.claude-fast.ai)
-- **Support**: [support@claude-fast.ai](mailto:support@claude-fast.ai)
-
 ---
 
 ## 🤝 **Contributing**
